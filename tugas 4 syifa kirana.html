@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> Biodata dan feeback</title>
+  </head>
+  <body>
+    <h1>Biodata saya </h1>
+    <table border="1"Cellpadding="5" Cellspacing="0">
+        <tr>
+            <th>Nama</th>
+            <td> syifa </td>
+        </tr>
+        <tr>
+            <th>Tempat/tanggal lahir</th>
+            <td> Nganjuk,29 mei 2009</td>
+        </tr>
+        <tr>
+            <th>Alamat</th>
+            <td>Sukomoro</td>
+        </tr>
+        <tr>
+            <th>No. Telepon</th>
+            <td>085808464321</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h1>Formulir Feedback</h1>
+    <Form action="submit_form" method="post">
+        <labelfor="nama">Nama Lengkap:</label><br>
+        <input type="text" id="nama" name="nama"placeholder="Nama Lengkap"><br><br>
+       
+        <laber for="email">Email:</label><br>
+        <input type="email" id="email" name="email"placeholder="contoh@domain.com"><br><br>
+         
+        <label for="pesan">Pesan Anda:</label><br>
+        <textarea id="pesan" name="pesan" rows="4" cols="50"placeholder="Tulis Pesan Anda Disini"></textarea><br><br>
+
+        <label for="gender">Jenis kelamin:</label><br>
+        <input type="radio" id="pria" name="gender" value="pria">
+        <label for="pria">Pria</label>
+        <input type="radio" id="wanita" name="gender" value="wanita">
+        <label for="wanita">Wanita</label><br><br>
+
+        <label for="minat">--Minat--</label><br>
+        <input type="checkbox" id="coding" name="minat[]" value="coding">
+        <label for="coding">Coding</label><br>
+        <input type="checkbox" id="desain" name="minat[]" value="desain">
+        <label for="desain">Desain</label><br>
+        <input type="checkbox" id="menulis" name="minat[]" value="menulis">
+        <label for="menulis">Menulis</label><br><br>
+
+        <label for="prodi">Program Studi:</label><br>
+        <select id="prodi" name="prodi">
+            <option value="">-Pilih Prodi-</option>
+            <option value="RPL">Rekayasa Perangkat Lunak</option>
+            <option value="TKJ">Teknik Komputer Jaringan</option>
+            <option value="MM">Multimedia</option>></select><br><br>
+
+          <input type="submit" value="Kirim">
+        </form>
+  </body>
+</html>
